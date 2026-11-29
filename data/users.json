@@ -1,0 +1,38 @@
+{
+  "owner@demo.com": {
+    "name": "Demo Owner",
+    "password": "43a0d17178a9d26c9e0fe9a74b0b45e38d32f27aed887a008a54bf6e033bf7b9",
+    "role": "Startup Owner",
+    "created": "2026-04-14 15:53:04.928711"
+  },
+  "investor@demo.com": {
+    "name": "Demo Investor",
+    "password": "4f841b0d8d0c53395802c1588be3b15c0f26336a019b93a98a03bce1ad693d8e",
+    "role": "Investor",
+    "created": "2026-04-14 15:53:04.928753"
+  },
+  "jhanvi@gmail.com": {
+    "name": "jhanvi",
+    "password": "e68ad0b7cc5ff02ad77b05f8883a2969f0db07dc2864c2151a311ab779e0df24",
+    "role": "Startup Owner",
+    "created": "2026-04-14 15:53:56.785238"
+  },
+  "mosu@gmail.com": {
+    "name": "mosu",
+    "password": "d060aec4ecdb1bf24181ff8493f7182c4f58c2a50cd805d4d5352450239e69cd",
+    "role": "Investor",
+    "created": "2026-04-14 16:09:33.091470"
+  },
+  "rupal@gmail.com": {
+    "name": "rupal",
+    "password": "6188d834739e9de518a0089821210204b6086b687124c0df3a070d4cf840d587",
+    "role": "Startup Owner",
+    "created": "2026-04-15 17:14:59.728452"
+  },
+  "rupal17@gmail.com": {
+    "name": "rupal",
+    "password": "6188d834739e9de518a0089821210204b6086b687124c0df3a070d4cf840d587",
+    "role": "Investor",
+    "created": "2026-04-15 17:18:42.542859"
+  }
+}

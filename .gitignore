@@ -1,0 +1,56 @@
+# ============================================================
+# .gitignore — StartupSense AI
+# ============================================================
+
+# --- Secrets (NEVER upload) ---
+.env
+*.env.local
+secrets.toml
+.streamlit/secrets.toml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Data (optional — remove if you want CSV in repo) ---
+# data/*.csv
+
+# --- ML Model binaries (large files) ---
+models/saved/*.pkl
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Streamlit ---
+.streamlit/
